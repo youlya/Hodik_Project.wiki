@@ -1,2 +1,3 @@
 ## Welcome to the Hodik Project!  
-<img src="../../NBP_Hodik/_resources/img/robo.jpg"/>
+
+### Find all needed information on pages sidebar ->
